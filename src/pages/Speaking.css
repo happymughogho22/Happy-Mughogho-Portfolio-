@@ -1,0 +1,272 @@
+
+.speaking-page {
+  background: var(--paper);
+  color: var(--navy);
+}
+
+.speaking-hero {
+  min-height: 590px;
+  padding: 120px 10% 55px;
+  background: var(--navy);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.speaking-kicker,
+.speaking-overline {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+}
+
+.speaking-kicker {
+  color: var(--gold-light);
+}
+
+.speaking-hero h1 {
+  max-width: 900px;
+  margin-top: 30px;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(42px, 6vw, 76px);
+  line-height: 1.15;
+  font-weight: 500;
+}
+
+.speaking-hero h1 span {
+  color: var(--gold-light);
+}
+
+.speaking-hero > p {
+  max-width: 650px;
+  margin-top: 25px;
+  color: rgba(255,255,255,.72);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.speaking-hero-link,
+.speaking-contact a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  margin-top: 30px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid var(--gold);
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.speaking-hero-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 85px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255,255,255,.18);
+  color: rgba(255,255,255,.55);
+  font-size: 9px;
+  letter-spacing: 1.2px;
+}
+
+.speaking-intro,
+.speaking-opportunities,
+.speaking-note {
+  padding: 100px 10%;
+}
+
+.speaking-overline {
+  color: var(--gold);
+}
+
+.speaking-intro h2,
+.speaking-opportunities h2,
+.speaking-note h2 {
+  max-width: 750px;
+  margin-top: 25px;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(32px, 4vw, 49px);
+  line-height: 1.3;
+  font-weight: 500;
+}
+
+.speaking-intro h2 span {
+  color: var(--blue);
+}
+
+.speaking-intro > p,
+.speaking-opportunities > p,
+.speaking-note > p {
+  max-width: 690px;
+  margin-top: 20px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.speaking-interest-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 55px;
+}
+
+.speaking-interest-card {
+  min-height: 230px;
+  padding: 30px;
+  border: 1px solid rgba(16, 28, 53, .12);
+  background: var(--white);
+}
+
+.speaking-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--gold);
+}
+
+.speaking-card-top span {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.speaking-interest-card h3 {
+  margin-top: 30px;
+  font-family: "Playfair Display", serif;
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.speaking-interest-card p {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.speaking-philosophy {
+  padding: 90px 10%;
+  background: var(--navy);
+  color: white;
+}
+
+.speaking-philosophy-content {
+  max-width: 850px;
+  margin: 45px auto 0;
+  text-align: center;
+}
+
+.speaking-philosophy-content > svg {
+  color: var(--gold-light);
+}
+
+.speaking-philosophy blockquote {
+  margin-top: 25px;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(26px, 3.5vw, 42px);
+  line-height: 1.5;
+}
+
+.speaking-philosophy-content > span {
+  display: block;
+  margin-top: 30px;
+  color: var(--gold-light);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.speaking-engagement-list {
+  margin-top: 45px;
+  border-top: 1px solid rgba(16, 28, 53, .15);
+}
+
+.speaking-engagement-item {
+  display: grid;
+  grid-template-columns: 55px 1fr 25px;
+  align-items: center;
+  gap: 15px;
+  padding: 23px 5px;
+  border-bottom: 1px solid rgba(16, 28, 53, .15);
+}
+
+.speaking-engagement-item > span {
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.speaking-engagement-item p {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.speaking-engagement-item svg {
+  color: var(--blue);
+}
+
+.speaking-note {
+  background: var(--blue-light);
+}
+
+.speaking-note h2 {
+  max-width: 800px;
+}
+
+.speaking-contact {
+  padding: 100px 10%;
+  background: var(--navy);
+  color: white;
+}
+
+.speaking-contact h2 {
+  max-width: 700px;
+  margin-top: 25px;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(35px, 4vw, 52px);
+  font-weight: 500;
+}
+
+.speaking-contact > p {
+  max-width: 620px;
+  margin-top: 18px;
+  color: rgba(255,255,255,.7);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+@media (max-width: 700px) {
+  .speaking-hero {
+    min-height: 520px;
+    padding: 100px 7% 40px;
+  }
+
+  .speaking-hero-bottom {
+    flex-direction: column;
+    margin-top: 60px;
+  }
+
+  .speaking-intro,
+  .speaking-opportunities,
+  .speaking-note,
+  .speaking-philosophy,
+  .speaking-contact {
+    padding: 75px 7%;
+  }
+
+  .speaking-interest-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .speaking-interest-card {
+    min-height: auto;
+  }
+
+  .speaking-engagement-item {
+    grid-template-columns: 35px 1fr 20px;
+    gap: 10px;
+  }
+}

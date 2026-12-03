@@ -1,0 +1,308 @@
+
+.experience-page {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+/* HERO */
+.experience-hero {
+  min-height: 570px;
+  padding: 110px 10%;
+  background: var(--navy);
+  color: var(--white);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.experience-kicker,
+.experience-overline {
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.experience-hero h1 {
+  max-width: 850px;
+  margin: 28px 0;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 6vw, 76px);
+  font-weight: 500;
+  line-height: 1.12;
+}
+
+.experience-hero h1 span {
+  color: var(--gold-light);
+}
+
+.experience-hero > p {
+  max-width: 650px;
+  color: #d5dbe5;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.experience-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 35px;
+  padding: 15px 22px;
+  background: var(--gold);
+  color: var(--navy);
+  font-size: 13px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.experience-button:hover {
+  background: var(--gold-light);
+  transform: translateY(-3px);
+}
+
+/* INTRODUCTION */
+.experience-intro {
+  padding: 100px 10%;
+}
+
+.experience-intro h2,
+.experience-section-heading h2,
+.experience-skills h2,
+.experience-closing h2 {
+  max-width: 750px;
+  margin-top: 22px;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(30px, 4vw, 45px);
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--navy);
+}
+
+.experience-intro > p {
+  max-width: 750px;
+  margin-top: 25px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* PROFESSIONAL EXPERIENCE */
+.professional-experience {
+  padding: 100px 10%;
+  background: var(--blue-light);
+}
+
+.experience-section-heading {
+  max-width: 750px;
+  margin-bottom: 55px;
+}
+
+.experience-section-heading > p {
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.experience-timeline {
+  max-width: 850px;
+}
+
+.experience-item {
+  display: grid;
+  grid-template-columns: 55px 1fr;
+  gap: 25px;
+  margin-bottom: 35px;
+}
+
+.experience-marker {
+  width: 42px;
+  height: 42px;
+  background: var(--navy);
+  color: var(--gold-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.experience-card {
+  padding: 35px;
+  background: var(--white);
+  border: 1px solid rgba(16, 28, 53, 0.08);
+}
+
+.experience-category {
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.experience-card h3 {
+  margin-top: 18px;
+  color: var(--navy);
+  font-family: 'Playfair Display', serif;
+  font-size: 27px;
+  font-weight: 500;
+}
+
+.experience-card h4 {
+  margin-top: 8px;
+  color: var(--blue);
+  font-size: 14px;
+}
+
+.experience-period {
+  display: inline-block;
+  margin-top: 15px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.experience-card > p {
+  margin-top: 22px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.experience-card ul {
+  margin-top: 22px;
+  padding-left: 20px;
+}
+
+.experience-card li {
+  margin-bottom: 10px;
+  color: var(--ink-soft);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* LEADERSHIP */
+.leadership-section {
+  padding: 100px 10%;
+}
+
+.leadership-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.leadership-card {
+  min-height: 260px;
+  padding: 30px;
+  background: var(--white);
+  border: 1px solid rgba(16, 28, 53, 0.08);
+  transition: 0.3s ease;
+}
+
+.leadership-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(16, 28, 53, 0.08);
+}
+
+.leadership-number {
+  display: block;
+  margin-bottom: 22px;
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.leadership-card svg {
+  margin-bottom: 18px;
+  color: var(--blue);
+}
+
+.leadership-card h3 {
+  color: var(--navy);
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.leadership-card h4 {
+  margin-top: 8px;
+  color: var(--blue);
+  font-size: 13px;
+}
+
+.leadership-card p {
+  margin-top: 15px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* SKILLS */
+.experience-skills {
+  padding: 100px 10%;
+  background: var(--navy);
+}
+
+.experience-skills h2 {
+  color: var(--white);
+}
+
+.experience-skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 40px;
+}
+
+.experience-skill-list span {
+  padding: 13px 18px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #e4e8ef;
+  font-size: 13px;
+}
+
+/* CLOSING */
+.experience-closing {
+  padding: 110px 10%;
+}
+
+.experience-closing > p {
+  max-width: 700px;
+  margin-top: 22px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+  .experience-hero,
+  .experience-intro,
+  .professional-experience,
+  .leadership-section,
+  .experience-skills,
+  .experience-closing {
+    padding: 75px 7%;
+  }
+
+  .experience-item {
+    grid-template-columns: 35px 1fr;
+    gap: 12px;
+  }
+
+  .experience-marker {
+    width: 32px;
+    height: 32px;
+    font-size: 10px;
+  }
+
+  .experience-card {
+    padding: 25px;
+  }
+
+  .leadership-grid {
+    grid-template-columns: 1fr;
+  }
+}

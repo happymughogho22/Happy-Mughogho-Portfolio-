@@ -1,0 +1,255 @@
+
+.initiatives-page {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+/* HERO */
+.initiatives-hero {
+  min-height: 570px;
+  padding: 110px 10%;
+  background: var(--navy);
+  color: var(--white);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.initiatives-kicker,
+.initiatives-overline {
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.initiatives-hero h1 {
+  max-width: 900px;
+  margin: 28px 0;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(42px, 6vw, 76px);
+  font-weight: 500;
+  line-height: 1.12;
+}
+
+.initiatives-hero h1 span {
+  color: var(--gold-light);
+}
+
+.initiatives-hero > p {
+  max-width: 650px;
+  color: #d5dbe5;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.initiatives-hero-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 35px;
+  padding: 15px 22px;
+  background: var(--gold);
+  color: var(--navy);
+  font-size: 13px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.initiatives-hero-link:hover {
+  background: var(--gold-light);
+  transform: translateY(-3px);
+}
+
+/* INTRO */
+.initiatives-intro {
+  padding: 100px 10%;
+}
+
+.initiatives-intro h2,
+.initiatives-belief h2,
+.initiatives-closing h2 {
+  max-width: 800px;
+  margin-top: 22px;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--navy);
+}
+
+.initiatives-intro > p,
+.initiatives-belief > p,
+.initiatives-closing > p {
+  max-width: 750px;
+  margin-top: 25px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* VENTURE CARDS */
+.ventures-section {
+  padding: 30px 10% 100px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.venture-card {
+  min-height: 510px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  transition: 0.3s ease;
+}
+
+.venture-card:hover {
+  transform: translateY(-5px);
+}
+
+.venture-tech {
+  background: var(--navy);
+  color: var(--white);
+}
+
+.venture-life {
+  background: var(--paper-dark);
+  color: var(--navy);
+  border: 1px solid rgba(16, 28, 53, 0.1);
+}
+
+.venture-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.venture-number {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--gold);
+}
+
+.venture-type {
+  max-width: 220px;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  line-height: 1.6;
+  text-align: right;
+  opacity: 0.75;
+}
+
+.venture-icon {
+  margin-top: 45px;
+  color: var(--gold);
+}
+
+.venture-card h2 {
+  margin-top: 22px;
+  font-family: "Playfair Display", serif;
+  font-size: 36px;
+  font-weight: 500;
+}
+
+.venture-description {
+  margin-top: 20px;
+  font-size: 14px;
+  line-height: 1.9;
+  opacity: 0.8;
+}
+
+.venture-vision {
+  margin-top: 30px;
+  padding: 20px;
+  border-left: 2px solid var(--gold);
+  background: rgba(182, 154, 99, 0.08);
+}
+
+.venture-vision span {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: var(--gold);
+}
+
+.venture-vision p {
+  margin-top: 10px;
+  font-family: "Playfair Display", serif;
+  font-size: 19px;
+  line-height: 1.5;
+}
+
+.venture-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 30px;
+  color: var(--gold-light);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.venture-life .venture-link {
+  color: var(--blue);
+}
+
+.venture-link:hover {
+  gap: 15px;
+}
+
+.venture-status {
+  margin-top: auto;
+  padding-top: 30px;
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* BIGGER PICTURE */
+.initiatives-belief {
+  padding: 100px 10%;
+  background: var(--blue-light);
+}
+
+.initiatives-belief h2 {
+  max-width: 750px;
+}
+
+/* CLOSING */
+.initiatives-closing {
+  padding: 110px 10%;
+}
+
+/* RESPONSIVE */
+@media (max-width: 850px) {
+  .ventures-section {
+    grid-template-columns: 1fr;
+  }
+
+  .venture-card {
+    min-height: 460px;
+  }
+}
+
+@media (max-width: 700px) {
+  .initiatives-hero,
+  .initiatives-intro,
+  .ventures-section,
+  .initiatives-belief,
+  .initiatives-closing {
+    padding: 75px 7%;
+  }
+
+  .venture-card {
+    padding: 30px;
+  }
+
+  .venture-card h2 {
+    font-size: 31px;
+  }
+}

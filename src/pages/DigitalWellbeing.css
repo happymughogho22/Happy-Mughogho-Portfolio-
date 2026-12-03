@@ -1,0 +1,216 @@
+
+.digital-page {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+/* HERO */
+.digital-hero {
+  min-height: 590px;
+  padding: 120px 10% 100px;
+  background: var(--navy);
+  color: var(--white);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.digital-kicker,
+.digital-overline {
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.digital-hero h1 {
+  max-width: 850px;
+  margin: 28px 0;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 6vw, 76px);
+  font-weight: 500;
+  line-height: 1.12;
+}
+
+.digital-hero h1 span {
+  color: var(--gold-light);
+}
+
+.digital-hero > p {
+  max-width: 650px;
+  color: #d5dbe5;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.digital-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 35px;
+  padding: 15px 22px;
+  background: var(--gold);
+  color: var(--navy);
+  font-size: 13px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.digital-button:hover {
+  background: var(--gold-light);
+  transform: translateY(-3px);
+}
+
+/* INTRODUCTION */
+.digital-introduction {
+  padding: 110px 10%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+}
+
+.digital-introduction h2,
+.digital-section-heading h2,
+.digital-foundation h2 {
+  margin-top: 22px;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(30px, 4vw, 45px);
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--navy);
+}
+
+.digital-intro-copy p {
+  margin-bottom: 20px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* AREAS OF FOCUS */
+.digital-areas {
+  padding: 100px 10%;
+  background: var(--blue-light);
+}
+
+.digital-section-heading {
+  max-width: 650px;
+  margin-bottom: 55px;
+}
+
+.digital-section-heading > p {
+  margin-top: 18px;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.digital-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.digital-card {
+  min-height: 270px;
+  padding: 30px;
+  background: var(--white);
+  border: 1px solid rgba(16, 28, 53, 0.08);
+  transition: 0.3s ease;
+}
+
+.digital-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(16, 28, 53, 0.08);
+}
+
+.digital-number {
+  display: block;
+  margin-bottom: 25px;
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.digital-card svg {
+  margin-bottom: 18px;
+  color: var(--blue);
+}
+
+.digital-card h3 {
+  margin-bottom: 13px;
+  color: var(--navy);
+  font-size: 18px;
+}
+
+.digital-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* FOUNDATION */
+.digital-foundation {
+  padding: 110px 10%;
+  max-width: 1100px;
+}
+
+.digital-foundation h2 {
+  max-width: 700px;
+}
+
+.digital-foundation > p {
+  max-width: 700px;
+  margin-top: 25px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.digital-foundation-note {
+  max-width: 700px;
+  margin-top: 35px;
+  padding: 25px;
+  border-left: 3px solid var(--gold);
+  background: var(--paper-dark);
+  color: var(--navy);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .digital-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .digital-introduction {
+    gap: 45px;
+  }
+}
+
+@media (max-width: 650px) {
+  .digital-hero {
+    min-height: 520px;
+    padding: 90px 7%;
+  }
+
+  .digital-introduction,
+  .digital-areas,
+  .digital-foundation {
+    padding: 75px 7%;
+  }
+
+  .digital-introduction {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .digital-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .digital-card {
+    min-height: auto;
+  }
+}

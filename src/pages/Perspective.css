@@ -1,0 +1,263 @@
+
+.perspective-page {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+/* HERO */
+.perspective-hero {
+  min-height: 570px;
+  padding: 110px 10%;
+  background: var(--navy);
+  color: var(--white);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.perspective-kicker,
+.perspective-overline {
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.perspective-hero h1 {
+  max-width: 900px;
+  margin: 28px 0;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(42px, 6vw, 76px);
+  font-weight: 500;
+  line-height: 1.12;
+}
+
+.perspective-hero h1 span {
+  color: var(--gold-light);
+}
+
+.perspective-hero > p {
+  max-width: 650px;
+  color: #d5dbe5;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.perspective-hero-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 35px;
+  padding: 15px 22px;
+  background: var(--gold);
+  color: var(--navy);
+  font-size: 13px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.perspective-hero-link:hover {
+  background: var(--gold-light);
+  transform: translateY(-3px);
+}
+
+/* INTRO */
+.perspective-intro {
+  padding: 100px 10%;
+}
+
+.perspective-intro h2,
+.perspective-section-heading h2,
+.perspective-writing h2,
+.perspective-research h2,
+.perspective-closing h2 {
+  max-width: 850px;
+  margin-top: 22px;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--navy);
+}
+
+.perspective-intro > p,
+.perspective-section-heading > p,
+.perspective-writing > p,
+.perspective-research > p,
+.perspective-closing > p {
+  max-width: 750px;
+  margin-top: 25px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* INTERESTS */
+.perspective-interests {
+  padding: 100px 10%;
+  background: var(--blue-light);
+}
+
+.perspective-section-heading {
+  max-width: 750px;
+  margin-bottom: 50px;
+}
+
+.perspective-interest-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.perspective-interest-card {
+  min-height: 290px;
+  padding: 35px;
+  background: var(--white);
+  border: 1px solid rgba(16, 28, 53, 0.08);
+  transition: 0.3s ease;
+}
+
+.perspective-interest-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(16, 28, 53, 0.07);
+}
+
+.perspective-interest-number {
+  display: block;
+  margin-bottom: 25px;
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.perspective-interest-card svg {
+  color: var(--blue);
+  margin-bottom: 20px;
+}
+
+.perspective-interest-card h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 23px;
+  font-weight: 500;
+  color: var(--navy);
+}
+
+.perspective-interest-card p {
+  margin-top: 15px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* WRITING */
+.perspective-writing {
+  padding: 100px 10%;
+}
+
+.perspective-empty-state {
+  max-width: 850px;
+  margin-top: 45px;
+  padding: 55px 40px;
+  text-align: center;
+  background: var(--white);
+  border: 1px solid rgba(16, 28, 53, 0.1);
+}
+
+.perspective-empty-icon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--blue-light);
+  color: var(--blue);
+}
+
+.perspective-empty-state > span {
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+}
+
+.perspective-empty-state h3 {
+  margin-top: 18px;
+  font-family: "Playfair Display", serif;
+  font-size: 27px;
+  font-weight: 500;
+  color: var(--navy);
+}
+
+.perspective-empty-state > p {
+  max-width: 600px;
+  margin: 18px auto 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* RESEARCH */
+.perspective-research {
+  padding: 100px 10%;
+  background: var(--navy);
+}
+
+.perspective-research h2 {
+  color: var(--white);
+}
+
+.perspective-research > p {
+  color: #c4cedb;
+}
+
+.perspective-research-topics {
+  max-width: 850px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 35px;
+}
+
+.perspective-research-topics span {
+  padding: 13px 18px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #e4e8ef;
+  font-size: 12px;
+}
+
+.perspective-research-note {
+  padding-left: 20px;
+  border-left: 2px solid var(--gold);
+}
+
+/* CLOSING */
+.perspective-closing {
+  padding: 110px 10%;
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+  .perspective-hero,
+  .perspective-intro,
+  .perspective-interests,
+  .perspective-writing,
+  .perspective-research,
+  .perspective-closing {
+    padding: 75px 7%;
+  }
+
+  .perspective-interest-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .perspective-interest-card {
+    min-height: 250px;
+    padding: 30px;
+  }
+
+  .perspective-empty-state {
+    padding: 40px 25px;
+  }
+}
